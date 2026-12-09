@@ -1,0 +1,16 @@
+From: Campus Library <library@example.edu>
+To: All Students <students@example.edu>
+Date: Tue, 1 Dec 2026 08:00
+Subject: Library news - December
+
+Hello everyone,
+
+Here is what's new at the library this month:
+
+- 200 new e-books on machine learning and data science are now available.
+- The second-floor study rooms have been repainted and have new chairs.
+- Our winter reading display features books by local authors.
+
+No action is needed. Enjoy your reading!
+
+Campus Library Team

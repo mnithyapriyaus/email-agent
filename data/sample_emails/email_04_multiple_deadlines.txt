@@ -1,0 +1,18 @@
+From: Lucas Becker <lucas.becker@example.edu>
+To: Project Team <ai-capstone-team@example.edu>
+Date: Mon, 30 Nov 2026 18:40
+Subject: Capstone - next steps and deadlines
+
+Hi team,
+
+Great meeting today. Here is what we agreed:
+
+1. Daniel will set up the code folder and virtual environment by 2 December 2026.
+2. Amara will write the 10 sample emails by 4 December 2026.
+3. I will draft the architecture diagram by 7 December 2026.
+4. All of us will present the working prototype to our mentor on 15 December 2026.
+
+Please reply if any of these dates do not work for you.
+
+Thanks,
+Lucas

@@ -1,0 +1,36 @@
+# Start both parts with one command:   docker compose up --build
+#   API (with interactive docs):  http://localhost:8000/docs
+#   Streamlit app:                http://localhost:8501
+# Stop with Ctrl+C, then:         docker compose down
+#
+# Your keys come from .env at run time - they are never copied into the image.
+# Ports are bound to 127.0.0.1, so only this computer can open the app.
+services:
+  api:
+    build: .
+    image: mnithyapriyaus/email-agent:latest
+    env_file: .env
+    environment:
+      - CHECKPOINT_DB=data/checkpoints.db   # paused emails survive an API restart
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - api-model-cache:/home/appuser/.cache   # the embedding model downloads once, then is reused
+    restart: unless-stopped
+
+  ui:
+    build: .
+    image: mnithyapriyaus/email-agent:latest
+    env_file: .env
+    command: >
+      sh -c "python -m app.rag.ingest &&
+             streamlit run ui/streamlit_app.py --server.address 0.0.0.0 --server.port 8501 --server.headless true --browser.gatherUsageStats false"
+    ports:
+      - "127.0.0.1:8501:8501"
+    volumes:
+      - ui-model-cache:/home/appuser/.cache
+    restart: unless-stopped
+
+volumes:
+  api-model-cache:
+  ui-model-cache:

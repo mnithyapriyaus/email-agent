@@ -1,0 +1,13 @@
+langchain-google-genai
+langchain-groq
+langgraph
+langgraph-checkpoint-sqlite
+chromadb
+pydantic
+python-dotenv
+streamlit
+fastapi
+uvicorn
+httpx
+pytest
+langsmith

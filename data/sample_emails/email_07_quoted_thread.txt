@@ -1,0 +1,32 @@
+From: Sophie Laurent <sophie.laurent@example.edu>
+To: Daniel Kim <daniel.kim@example.edu>
+Date: Thu, 10 Dec 2026 16:45
+Subject: RE: RE: Seminar slides
+
+Hi Daniel,
+
+Thanks for the update. Please send me the final version of the slides by 11 December 2026 so I can upload them to the seminar page.
+
+Sophie
+
+-----Original Message-----
+From: Daniel Kim <daniel.kim@example.edu>
+Sent: Tue, 8 Dec 2026 12:10
+Subject: RE: Seminar slides
+
+Hi Sophie,
+
+I have finished the first draft. I will add the results section and send the final version soon.
+
+Daniel
+
+-----Original Message-----
+From: Sophie Laurent <sophie.laurent@example.edu>
+Sent: Fri, 4 Dec 2026 09:00
+Subject: Seminar slides
+
+Hi Daniel,
+
+Can you prepare 10 slides on transformers for the seminar? Please send a first draft by 8 December 2026.
+
+Sophie

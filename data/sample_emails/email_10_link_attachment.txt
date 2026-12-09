@@ -1,0 +1,18 @@
+From: Finance Office <finance@example.edu>
+To: Daniel Kim <daniel.kim@example.edu>
+Date: Fri, 4 Dec 2026 13:30
+Subject: Scholarship documents required
+
+Dear Daniel,
+
+To process your merit scholarship for this semester, please upload the following documents by 11 December 2026:
+
+- A copy of your latest mark sheet
+- Your bank account details form (attached: bank_form.pdf)
+
+You can upload them at https://portal.example.edu/scholarship
+
+If you have already submitted these, please ignore this email.
+
+Regards,
+Finance Office

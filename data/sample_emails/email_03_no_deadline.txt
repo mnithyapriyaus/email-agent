@@ -1,0 +1,13 @@
+From: Amara Okafor <amara.okafor@example.edu>
+To: Daniel Kim <daniel.kim@example.edu>
+Date: Tue, 1 Dec 2026 14:20
+Subject: Can you share your notes?
+
+Hey Daniel,
+
+I missed Thursday's lecture on graph algorithms because I was unwell. Could you share your notes with me when you get a chance?
+
+Also, do you know if the professor covered Dijkstra's algorithm in that class?
+
+Thanks a lot,
+Amara

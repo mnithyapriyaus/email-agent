@@ -1,0 +1,15 @@
+From: Dr. Elena García <elena.garcia@example.edu>
+To: Daniel Kim <daniel.kim@example.edu>
+Date: Mon, 30 Nov 2026 09:15
+Subject: Lab report submission - Data Structures
+
+Hi Daniel,
+
+Please submit your Lab 4 report on binary search trees through the course portal by 10 December 2026, 5:00 PM.
+
+The report should include your code, three test cases and a short analysis of time complexity.
+
+Let me know if you have any questions.
+
+Regards,
+Dr. Elena García

@@ -1,0 +1,16 @@
+# Never put secrets or local files into the Docker image
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+*.zip
+
+# generated while the app runs - each container makes its own
+data/chroma/
+data/audit_log.jsonl
+data/preferences.json
+data/checkpoints.db
+evals/results.json

@@ -1,0 +1,19 @@
+# secrets - NEVER upload
+.env
+
+# virtual environment and generated files
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+data/chroma/
+data/audit_log.jsonl
+data/preferences.json
+data/checkpoints.db
+data/checkpoints.db-*
+*key*.txt
+~$*
+*.zip
+*.tmp
+models.py
+test_google.py

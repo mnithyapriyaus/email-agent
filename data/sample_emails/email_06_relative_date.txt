@@ -1,0 +1,13 @@
+From: Yuki Tanaka <yuki.tanaka@example.edu>
+To: Daniel Kim <daniel.kim@example.edu>
+Date: Mon, 30 Nov 2026 10:30
+Subject: Hackathon registration
+
+Hi Daniel,
+
+Registrations for the inter-college AI hackathon close this Friday. Could you fill in the team registration form by then? We need the names and email IDs of all four members.
+
+Also, please book a discussion room for tomorrow afternoon so we can plan our idea.
+
+Cheers,
+Yuki

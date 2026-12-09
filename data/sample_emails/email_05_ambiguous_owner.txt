@@ -1,0 +1,13 @@
+From: Office Admin <admin@example.edu>
+To: CS Department Staff <cs-staff@example.edu>
+Date: Wed, 2 Dec 2026 11:05
+Subject: Projector in Room 204
+
+Hi all,
+
+The projector in Room 204 has stopped working again. Someone should contact the IT helpdesk to get it repaired before the guest lecture next week.
+
+It would also be good if one of you could check whether the spare HDMI cable is still in the cupboard.
+
+Thanks,
+Office Admin
